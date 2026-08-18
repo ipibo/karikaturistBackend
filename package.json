@@ -10,6 +10,9 @@
     "strapi": "strapi"
   },
   "devDependencies": {},
+  "resolutions": {
+    "nanoid": "^3.3.18"
+  },
   "dependencies": {
     "@strapi/strapi": "4.17.1",
     "@strapi/plugin-users-permissions": "4.17.1",
